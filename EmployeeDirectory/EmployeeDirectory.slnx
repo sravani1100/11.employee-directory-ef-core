@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="EmployeeDirectory.BLL/EmployeeDirectory.BLL.csproj" />
+  <Project Path="EmployeeDirectory.Common/EmployeeDirectory.Common.csproj" Id="cfb4d958-1639-4d5d-a30d-4ac1e07cae49" />
+  <Project Path="EmployeeDirectory.DLL/EmployeeDirectory.DAL.csproj" />
+  <Project Path="EmployeeDirectory.UI/EmployeeDirectory.UI.csproj" Id="338e82f0-f04c-46e6-9b81-b5aed208335c" />
+</Solution>
